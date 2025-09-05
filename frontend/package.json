@@ -9,7 +9,7 @@
     "axios": "^1.7.9",
     "cra-template": "1.2.0",
     "fabric": "^6.5.4",
-    "jspdf": "^2.5.2",
+    "jspdf": "^3.0.2",
     "jwt-decode": "^4.0.0",
     "leaflet": "^1.9.4",
     "papaparse": "^5.5.2",
